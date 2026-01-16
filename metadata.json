@@ -1,0 +1,7 @@
+{
+  "name": "Menu Translator Pro",
+  "description": "A high-performance Chinese-to-English menu translator using Gemini AI for OCR, translation, and text-to-speech.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
